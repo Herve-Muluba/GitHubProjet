@@ -21,3 +21,8 @@ p{
     font-size: 2.5em;
     color: blue;
 }
+
+section p{
+    font-size: 1.5em;
+    color: #000;
+}
